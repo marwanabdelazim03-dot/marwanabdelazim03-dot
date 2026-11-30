@@ -1,5 +1,4 @@
-# Hi 👋, I'm Marwan Abdelazim
-
+```html
 <h1 align="center">Hi 👋, I'm Marwan Abdelazim</h1>
 
 <h3 align="center">🔐 Offensive Security Enthusiast | Python Security Automation Developer</h3>
@@ -26,13 +25,14 @@
 - 🛠️ **Cybersecurity Projects** - Building practical security tools and automation solutions, including CipherGaze and ThreatSense.
 
 ---
+
 ## 🌱 Currently Learning
 
-- 🔐 Advanced Web Application Penetration Testing
-- 🎯 Advanced penetration testing methodologies and vulnerability research
+- 🎯 Advanced Penetration Testing methodologies
+- 🔐 Web Application Security and Vulnerability Research
 - 💻 Binary Exploitation and Reverse Engineering
 - 🌐 Network Security and CCNA concepts
-- 🚩 CTF challenges across Web, Cryptography, Digital Forensics, and Reverse Engineering
+- 🚩 CTF challenges across multiple platforms
 
 ---
 
@@ -44,49 +44,79 @@
 - Python-based Security Automation tools
 - OSINT and Reconnaissance tools
 - Bug Bounty and Web Security research
-- CTF challenge development and cybersecurity projects
+- CTF challenge development
+- Open-source cybersecurity projects
 
-🆘 **I'm looking to learn more about:**
+🆘 **I'm always interested in learning more about:**
 
 - Advanced Exploit Development
 - Reverse Engineering techniques
 - Binary Exploitation
-- Advanced Python optimization and automation
+- Advanced Python optimization
 
 ---
 
 ## 💼 About Me
 
-- 🎓 Second-year Cybersecurity student at **Sohag National University** - Faculty of Computers and Information Technology.
-- 📊 Current GPA: **3.67/4.00** | Ranked **8th** in my Cybersecurity cohort.
+- 🎓 Second-year Cybersecurity student at **Sohag National University** - Faculty of Computers and Information.
+- 📊 GPA: **3.67/4.00** | Ranked **8th** in my Cybersecurity cohort.
 - 🐍 Focused on **Python automation** for penetration testing, reconnaissance, and security research.
 - 🎯 Main interests: Offensive Security, Web Exploitation, and Vulnerability Research.
-- 🏆 Solved **200+ CTF challenges** across multiple platforms, including TryHackMe, Hack The Box, picoCTF, and other CTF platforms.
-- 🚩 Participated in multiple CTF competitions, both individually and as part of a team.
-- 🌍 Achieved **Global Rank 109** in Null Origin CTF.
+- 🏆 Solved **200+ CTF challenges** across multiple platforms, including TryHackMe, Hack The Box, picoCTF, and PortSwigger.
+- 🚩 Participated in multiple CTF competitions as an individual player and team member.
+- 🌍 Achieved **Global Rank 109** in Null Origin CTF 2026.
 - 🥇 Achieved a **Top 50 team finish** in SpookyCTF 2026.
-- 📚 Completed eJPTv2 training and continuously developing practical penetration testing skills.
+- 📚 Completed eJPTv2 preparation and practical penetration testing training.
 
 ---
 
 ## 🌟 Experience & Community
 
-- 🌍 **CyberHX Global Ambassador** - Contributing to cybersecurity awareness and community initiatives.
+- 🌍 **CyberHX Global Ambassador** - Supporting cybersecurity awareness and community initiatives.
 - 🏴 **Founder & Captain of Professional Guessers** - Building and leading a competitive CTF community.
-- 🎓 **Penetration Testing Intern at Tips Hindawi** - Completed practical web application security training, including collaborative vulnerability assessment and documentation.
+- 🎓 **Professional Penetration Testing Intern at Tips Hindawi (Edrak For AI)** - Completed a 90-hour practical internship covering web, network, and API security, reconnaissance, and vulnerability assessment.
+- 🤝 Actively involved in cybersecurity communities, CTF competitions, and knowledge sharing.
 
 ---
 
-## 📜 Certifications & Training
+## 📜 Certifications & Professional Training
 
-- Google Cybersecurity Professional Certificate
-- Cisco Introduction to Cybersecurity
-- Cisco Networking Academy - Junior Cybersecurity Analyst Career Path
-- Cisco Networking Academy - Ethical Hacker
-- Cisco Networking Academy - Network Support and Security
-- eJPTv2 Penetration Testing Training
-- ITI - Cybersecurity for Beginners
-- ITI Creativa - C Programming
+### 🔐 Cybersecurity & Offensive Security
+
+- Google Cybersecurity Professional Certificate - Google / Coursera
+- Professional Penetration Testing Internship (90 Hours) - Tips Hindawi / Edrak For AI
+- Ethical Hacking Essentials (EHE) - EC-Council / Coursera
+- Ethical Hacker - Cisco Networking Academy
+- Penetration Testing Student (50.5 Hours) - Udemy
+
+### 🌐 Networking & Infrastructure
+
+- CCNA: Introduction to Networks - Cisco Networking Academy
+- CCNA: Switching, Routing, and Wireless Essentials - Cisco Networking Academy
+- CCNA: Enterprise Networking, Security, and Automation - Cisco Networking Academy
+- Network Security - Huawei ICT Academy
+- Network Support and Security - Cisco Networking Academy
+- Red Hat System Administration I - Mahara-Tech / ITI
+
+### 🛡️ Security Operations & Defense
+
+- CyberOps Associate - Cisco Networking Academy
+- Junior Cybersecurity Analyst Career Path - Cisco Networking Academy
+- Cybersecurity Defense Analyst Pathway Exam - Cisco Networking Academy
+- Introduction to Cybersecurity - Cisco Networking Academy
+- Introduction to Critical Infrastructure Protection (ICIP) - OPSWAT Academy
+- Mastercard Cybersecurity Job Simulation - Forage
+
+### 🐍 Programming & Automation
+
+- Automate Cybersecurity Tasks with Python - Google / Coursera
+- Python Programming Basics - Mahara-Tech / ITI
+- Cybersecurity For Beginners - Mahara-Tech / ITI
+
+### 🏆 CTF Competitions
+
+- L3m0n CTF 2026 Qualifiers - Certificate of Participation
+- NULL ORIGIN CTF 2026 - Certificate of Participation
 
 ---
 
@@ -136,7 +166,7 @@
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/>
   </a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noreferrer">
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/>
   </a>
 
@@ -160,7 +190,7 @@
 
 **Security Tools & Platforms:**
 
-`Kali Linux` `VMware` `Subfinder` `VirusTotal` `n8n` `TryHackMe` `Hack The Box` `picoCTF` `PortSwigger` `OBS`
+`Kali Linux` `VMware` `Subfinder` `VirusTotal` `n8n` `TryHackMe` `Hack The Box` `picoCTF` `PortSwigger`
 
 ---
 
@@ -233,3 +263,4 @@ An AI-powered Cyber Threat Intelligence automation agent built with n8n, integra
 ### ⭐ Show some love by starring the repositories!
 
 </div>
+```
