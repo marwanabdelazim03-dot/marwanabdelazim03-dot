@@ -1,56 +1,91 @@
+# Hi 👋, I'm Marwan Abdelazim
+
 <h1 align="center">Hi 👋, I'm Marwan Abdelazim</h1>
 
-<h3 align="center">🔐 Python Security Automation Developer | Cybersecurity Enthusiast</h3>
+<h3 align="center">🔐 Offensive Security Enthusiast | Python Security Automation Developer</h3>
 
 <p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTR2YTFsdnY4ZDhvNTMydmRhNW9qd3ljOHVoeXg2ZG5sZHZoMXIyMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif" width="380"/>
   <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWZuM3NxajhodTIyNmtic3Q3Nnc5eWd4bHFiZ3hnMDg4NWtvNWgxaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QV05sKERFPifgwg5Ar/giphy.webp" width="380"/>
 </p>
 
-<p align="center">A passionate cybersecurity student specializing in Python automation tools for penetration testing, reconnaissance, and OSINT operations.</p>
+<p align="center">
+  Cybersecurity student passionate about Offensive Security, Web Penetration Testing, and Python-based security automation. I enjoy discovering vulnerabilities, building security tools, solving CTF challenges, and exploring practical penetration testing techniques.
+</p>
 
 ---
+
 ## 🚀 Current Work
 
 🔭 **I'm currently working on:**
-- [**Cyber-Automation-Tools**](https://github.com/marwanabdelazim03-dot/Cyber-Automation-Tools) - Collection of Python-based security automation tools
-- **Information Disclosure Finder** - Automated vulnerability scanner for sensitive data exposure
-- **Subdomain Monitor** - Real-time subdomain enumeration with Telegram alerts
+
+- **CipherGaze** - Python-based web reconnaissance and intelligence tool for security researchers, featuring JavaScript analysis, exposed endpoint discovery, and sensitive information detection.
+- **ThreatSense** - AI-powered Cyber Threat Intelligence automation agent built with n8n, integrating threat feeds, security APIs, and Telegram alerts.
+- [**Cyber-Automation-Tools**](https://github.com/marwanabdelazim03-dot/Cyber-Automation-Tools) - Collection of Python-based cybersecurity automation tools for penetration testing and reconnaissance.
 
 ---
 
 ## 🌱 Currently Learning
 
-- 🎯 eJPTv2 preparation
-- 🔐 Advanced penetration testing methodologies
-- 🌐 Network security (CCNA track)
-- 🚩 CTF challenges on [picoCTF](https://picoctf.org/)
+- 🔐 Advanced Web Application Penetration Testing
+- 🎯 Advanced penetration testing methodologies and vulnerability research
+- 💻 Binary Exploitation and Reverse Engineering
+- 🌐 Network Security and CCNA concepts
+- 🚩 CTF challenges across Web, Cryptography, Digital Forensics, and Reverse Engineering
 
 ---
 
 ## 🤝 Open to Collaboration
 
 👯 **I'm looking to collaborate on:**
-- Security automation projects
-- OSINT and reconnaissance tools
-- Bug bounty automation frameworks
-- CTF challenge development
 
-🆘 **I'm looking for help with:**
-- Advanced exploit development
-- Reverse engineering techniques
-- Advanced Python optimization
+- Offensive Security and Penetration Testing projects
+- Python-based Security Automation tools
+- OSINT and Reconnaissance tools
+- Bug Bounty and Web Security research
+- CTF challenge development and cybersecurity projects
+
+🆘 **I'm looking to learn more about:**
+
+- Advanced Exploit Development
+- Reverse Engineering techniques
+- Binary Exploitation
+- Advanced Python optimization and automation
 
 ---
 
 ## 💼 About Me
 
-- 🎓 Cybersecurity student at **Sohag National University** - Faculty of Computers and Information
-- 🐍 Specialized in **Python automation** for security researchers and penetration testers
-- 🎯 Target audience: Security researchers, penetration testers, and bug bounty hunters
-- 🏆 Active on **TryHackMe** with completed pentesting modules
-- 📜 **Certifications**: Cisco Introduction to Cybersecurity, CCNA
-- 💻 **Working with**: Kali Linux, VMware, Python, Subfinder, n8n, OBS
+- 🎓 Second-year Cybersecurity student at **Sohag National University** - Faculty of Computers and Information Technology.
+- 📊 Current GPA: **3.67/4.00** | Ranked **8th** in my Cybersecurity cohort.
+- 🐍 Focused on **Python automation** for penetration testing, reconnaissance, and security research.
+- 🎯 Main interests: Offensive Security, Web Exploitation, and Vulnerability Research.
+- 🏆 Solved **200+ CTF challenges** across multiple platforms, including TryHackMe, Hack The Box, picoCTF, and other CTF platforms.
+- 🚩 Participated in multiple CTF competitions, both individually and as part of a team.
+- 🌍 Achieved **Global Rank 109** in Null Origin CTF.
+- 🥇 Achieved a **Top 50 team finish** in SpookyCTF 2026.
+- 📚 Completed eJPTv2 training and continuously developing practical penetration testing skills.
+
+---
+
+## 🌟 Experience & Community
+
+- 🌍 **CyberHX Global Ambassador** - Contributing to cybersecurity awareness and community initiatives.
+- 🏴 **Founder & Captain of Professional Guessers** - Building and leading a competitive CTF community.
+- 🎓 **Penetration Testing Intern at Tips Hindawi** - Completed practical web application security training, including collaborative vulnerability assessment and documentation.
+
+---
+
+## 📜 Certifications & Training
+
+- Google Cybersecurity Professional Certificate
+- Cisco Introduction to Cybersecurity
+- Cisco Networking Academy - Junior Cybersecurity Analyst Career Path
+- Cisco Networking Academy - Ethical Hacker
+- Cisco Networking Academy - Network Support and Security
+- eJPTv2 Penetration Testing Training
+- ITI - Cybersecurity for Beginners
+- ITI Creativa - C Programming
 
 ---
 
@@ -60,7 +95,7 @@
   <a href="mailto:marwanabdelazim03@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/marwan-abdelazim-b38b01324/">
+  <a href="https://www.linkedin.com/in/marwan-abdel-azeem/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.facebook.com/marwan.ahmed.357760/">
@@ -89,21 +124,21 @@
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/>
   </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/>
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/>
   </a>
-  
+
   <!-- Web Technologies -->
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/>
   </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+  <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/>
   </a>
-  
+
   <!-- Systems & Tools -->
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/>
@@ -122,6 +157,10 @@
   </a>
 </p>
 
+**Security Tools & Platforms:**
+
+`Kali Linux` `VMware` `Subfinder` `VirusTotal` `n8n` `TryHackMe` `Hack The Box` `picoCTF` `PortSwigger` `OBS`
+
 ---
 
 ## 📊 GitHub Stats
@@ -139,24 +178,42 @@
 
 ## 🏆 Featured Projects
 
-### [Cyber-Automation-Tools](https://github.com/marwanabdelazim03-dot/Cyber-Automation-Tools)
-A comprehensive collection of Python-based cybersecurity automation tools designed for security researchers and penetration testers.
+### 🔍 CipherGaze
+
+A Python-based web reconnaissance and intelligence tool designed to help security researchers automate information gathering and identify potentially exposed web resources.
 
 **Key Features:**
-- 🔍 Information Disclosure Finder
-- 🌐 Subdomain Monitor with Telegram alerts
-- 🤖 Automated reconnaissance workflows
-- 🛡️ OSINT gathering utilities
+
+- 🔎 Automated web reconnaissance
+- 📄 JavaScript asset analysis
+- 🔐 Detection of potentially exposed secrets
+- 🌐 API and configuration endpoint discovery
+- 🛡️ Soft-404 baseline analysis
+
+### 🤖 ThreatSense
+
+An AI-powered Cyber Threat Intelligence automation agent built with n8n, integrating AI models, threat intelligence feeds, security APIs, and Telegram.
+
+**Key Features:**
+
+- 🔍 Automated threat intelligence collection
+- 🤖 AI-assisted threat analysis
+- 🦠 VirusTotal integration
+- 📡 RSS-based threat monitoring
+- 📲 Automated Telegram security alerts
+- 📊 Google Sheets integration
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
-- ✅ Complete eJPTv2 certification
-- ✅ Contribute to 10+ open-source security projects
-- ✅ Build a comprehensive penetration testing toolkit
-- ✅ Publish security research and writeups
-- ✅ Grow freelance presence on Upwork
+- 🚀 Advance my Offensive Security and penetration testing skills.
+- 🔬 Develop and improve Python-based cybersecurity tools.
+- 🏆 Compete in more international CTF competitions with Professional Guessers.
+- 💻 Explore advanced exploit development and reverse engineering.
+- ✍️ Publish technical writeups and cybersecurity research.
+- 🤝 Contribute to open-source cybersecurity projects.
+- 🌍 Grow cybersecurity communities and help aspiring security researchers.
 
 ---
 
