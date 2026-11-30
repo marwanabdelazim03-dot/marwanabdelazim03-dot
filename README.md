@@ -17,14 +17,15 @@
 
 ## 🚀 Current Work
 
-🔭 **I'm currently working on:**
+🔭 **I'm currently focused on:**
 
-- **CipherGaze** - Python-based web reconnaissance and intelligence tool for security researchers, featuring JavaScript analysis, exposed endpoint discovery, and sensitive information detection.
-- **ThreatSense** - AI-powered Cyber Threat Intelligence automation agent built with n8n, integrating threat feeds, security APIs, and Telegram alerts.
-- [**Cyber-Automation-Tools**](https://github.com/marwanabdelazim03-dot/Cyber-Automation-Tools) - Collection of Python-based cybersecurity automation tools for penetration testing and reconnaissance.
+- 🚩 **CTF Competitions** - Participating in cybersecurity competitions and solving challenges across Web Exploitation, Digital Forensics, Cryptography, and Reverse Engineering.
+- 🔐 **Penetration Testing** - Practicing web application security testing, vulnerability discovery, and exploitation techniques.
+- 🐍 **Security Automation** - Developing Python-based tools for reconnaissance, OSINT, and automating penetration testing workflows.
+- 🔎 **Vulnerability Research** - Exploring web vulnerabilities, analyzing attack surfaces, and improving exploitation techniques.
+- 🛠️ **Cybersecurity Projects** - Building practical security tools and automation solutions, including CipherGaze and ThreatSense.
 
 ---
-
 ## 🌱 Currently Learning
 
 - 🔐 Advanced Web Application Penetration Testing
